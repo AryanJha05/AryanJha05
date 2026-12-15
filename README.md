@@ -1,80 +1,71 @@
 <div align="center">
 
-<img width="100%" alt="Aryan Jha — Data Engineering and Software Development" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:0B1220,100:0E7490&text=Aryan%20Jha&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Data%20Engineering%20%7C%20Software%20Development&descSize=17&descAlignY=61"/>
+<img src="./assets/pixel-hero.svg" width="100%" alt="Aryan Jha — red pixel-art portrait and terminal-style name. Data Engineering and Software Development."/>
 
-<img alt="Data pipelines, backend systems and problem solving" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1200&color=0891B2&center=true&vCenter=true&width=480&lines=Building+reliable+data+pipelines;Developing+backend+systems;Learning+something+new+every+day"/>
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-0E7490?style=for-the-badge&logo=vercel&logoColor=white)](https://aryanjha05.vercel.app/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aryan-jha-050406aj)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/UnwBgXvgrL/)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:aryan42006@gmail.com)
+<sub><a href="https://aryanjha05.vercel.app/">PORTFOLIO</a> &nbsp; / &nbsp; <a href="https://linkedin.com/in/aryan-jha-050406aj">LINKEDIN</a> &nbsp; / &nbsp; <a href="https://leetcode.com/u/UnwBgXvgrL/">LEETCODE</a> &nbsp; / &nbsp; <a href="mailto:aryan42006@gmail.com">CONTACT</a></sub>
 
 </div>
 
-## About me
+### 🟥 `about` — `whoami && git log --graph`
 
-I'm a B.Tech Computer Science & Engineering (AI & ML) student at Parul University, interested in building reliable data pipelines and software systems.
+B.Tech CSE (AI & ML) student at Parul University, graduating in 2028. I build data pipelines, backend services and software prototypes.
 
-- **Primary focus:** Data Engineering — Python, SQL, ETL and workflow orchestration.
-- **Software development:** Backend APIs, databases, full-stack applications and problem solving.
-- **Currently learning:** PySpark, distributed processing, system design and AWS data services.
-- **Graduating:** 2028.
+<img src="./assets/engineering-log.svg" width="100%" alt="Engineering milestones: E-Commerce Sales ETL, MarketPulse, Kyaare, CIFAR-100 classifier, and B.Tech CSE at Parul University."/>
 
-## Featured projects
+### 🟥 `stack` — `ls ~/stack`
 
-| Project | What it does | Technologies |
-| :-- | :-- | :-- |
-| [E-Commerce Sales ETL](https://github.com/AryanJha05/Ecommerce-Sales-ETL) | Automated daily reporting from databases and a mock payments API, including validation and idempotent warehouse loading. | Python, Airflow, PostgreSQL, Flask, Docker |
-| Kyaare | Team-built public transit tracking prototype using smartphone GPS, offline synchronization and near-real-time updates. | FastAPI, MongoDB, WebSockets, Kotlin |
-| MarketPulse | B2B sales intelligence project with account activity tracking and intent scoring. | React, Node.js, Express, MongoDB |
-| CIFAR-100 Image Classifier | Image classification with transfer learning and an inference API. | Python, TensorFlow/Keras, FastAPI |
-
-Explore project details on my [portfolio](https://aryanjha05.vercel.app/). Some source repositories are private.
-
-## Engineering toolkit
+<div align="center">
 
 **Languages**
 
-<img alt="Python, Java, JavaScript, C and Bash" src="https://skillicons.dev/icons?i=py,java,js,c,bash&perline=8"/>
+<img src="https://skillicons.dev/icons?i=py,java,js,c,bash&theme=dark" alt="Python, Java, JavaScript, C, Bash"/>
 
-**Data engineering & databases**
+**Data & databases**
 
-![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/PySpark%20(fundamentals)-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-0E7490?style=flat-square)
-<img alt="PostgreSQL, MySQL and MongoDB" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&perline=8"/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL, MongoDB"/>
 
-**Backend & frontend**
+![Airflow](https://img.shields.io/badge/Airflow-161217?style=flat-square&logo=apacheairflow&logoColor=FF5952)
+![SQL](https://img.shields.io/badge/SQL-161217?style=flat-square&logoColor=FF5952)
+![PySpark](https://img.shields.io/badge/PySpark%20(fundamentals)-161217?style=flat-square&logo=apachespark&logoColor=FF5952)
 
-<img alt="FastAPI, Flask, Node.js, Express, React, HTML and CSS" src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express,react,html,css&perline=8"/>
+**Software development**
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,fastapi,flask,html,css&theme=dark" alt="React, Node.js, Express, FastAPI, Flask, HTML, CSS"/>
 
 **Infrastructure & ML**
 
-<img alt="Docker, Linux, Git, GitHub, AWS, TensorFlow and scikit-learn" src="https://skillicons.dev/icons?i=docker,linux,git,github,aws,tensorflow,sklearn&perline=8"/>
-
-## Problem solving
-
-<div align="center">
-
-| Coding problems solved | LeetCode contest rating | Focus |
-| :--: | :--: | :--: |
-| 960+ | 1721 | DSA & algorithms |
-
-<sub>December 2026 snapshot; see my coding profile for updates.</sub>
+<img src="https://skillicons.dev/icons?i=docker,linux,git,github,aws,tensorflow,sklearn&theme=dark" alt="Docker, Linux, Git, GitHub, AWS, TensorFlow, scikit-learn"/>
 
 </div>
 
-## GitHub activity
+### 🟥 `projects` — `ls ~/work`
+
+| Project | Description |
+| :-- | :-- |
+| [E-Commerce Sales ETL](https://github.com/AryanJha05/Ecommerce-Sales-ETL) | Multi-source batch ETL, automated Airflow DAGs, data validation and idempotent PostgreSQL warehouse loads. |
+| Kyaare | Team-built transit tracking prototype using smartphone GPS, offline synchronization and near-real-time updates. |
+| MarketPulse | B2B account intelligence, activity tracking and intent scoring with the MERN stack. |
+| CIFAR-100 classifier | Image classification using transfer learning and a FastAPI inference service. |
+
+Some source repositories are private. See my [portfolio](https://aryanjha05.vercel.app/) for more information.
+
+### 🟥 `problem-solving` — `cat coding-stats.txt`
+
+| Problems solved | LeetCode contest rating |
+| :--: | :--: |
+| **960+** | **1721** |
+
+<sub>December 2026 snapshot · <a href="https://leetcode.com/u/UnwBgXvgrL/">LeetCode profile</a></sub>
+
+### 🟥 `activity` — `git status`
 
 <div align="center">
 
-<img width="100%" alt="GitHub contribution streak" src="https://streak-stats.demolab.com/?user=AryanJha05&theme=transparent&hide_border=true"/>
-
-<img width="55%" alt="Most used repository languages" src="https://github-readme-stats.shion.dev/api/top-langs/?username=AryanJha05&theme=transparent&hide_border=true&layout=compact"/>
+<img width="100%" src="https://streak-stats.demolab.com/?user=AryanJha05&theme=dark&hide_border=true&background=09090B&ring=E43B35&fire=FF6D60&currStreakLabel=FF6D60&sideLabels=E5D2D0&dates=A4A0A0" alt="GitHub contribution streak"/>
 
 </div>
 
-## Certifications
+### 🟥 `certifications` — `ls ~/credentials`
 
 - AWS Academy Graduate — Data Engineering
 - IBM — Python Programming
@@ -82,10 +73,10 @@ Explore project details on my [portfolio](https://aryanjha05.vercel.app/). Some 
 - NVIDIA DLI — Building Agentic AI Applications with Large Language Models
 - NVIDIA DLI — Building RAG Agents with LLMs
 
+---
+
 <div align="center">
 
-**Code with purpose. Learn without limits.**
-
-<img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0B1220,100:0E7490"/>
+`$ code with purpose. learn without limits._`
 
 </div>
